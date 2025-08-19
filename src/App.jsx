@@ -6,7 +6,9 @@ function App() {
     <CardContextProvider>
       <Header />
       <Foodmenu />
+      
     </CardContextProvider>
+    
   );
 }
 
